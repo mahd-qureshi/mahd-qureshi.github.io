@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <title>MQ — Mahd Qureshi</title>
-  <rect width="64" height="64" rx="14" fill="#242522"/>
-  <g fill="#fcfcfa">
-    <path d="M9 45V19h6l6 11 6-11h6v26h-6V30l-6 10-6-10v15Z"/>
-    <path fill-rule="evenodd" d="M46 18c7 0 11 5 11 14s-4 14-11 14-11-5-11-14 4-14 11-14Zm0 6c-3.5 0-5 2.5-5 8s1.5 8 5 8 5-2.5 5-8-1.5-8-5-8Z"/>
-    <path d="m45 35 12 12-4 4-12-12Z"/>
-  </g>
+  <rect width="64" height="64" rx="16" fill="#17181b"/>
+  <path fill="#fffdf8" fill-rule="evenodd" d="
+    M6 46V17h7l7 13 7-13h6v4
+    C35.6 17.8 39.3 16 44 16c8.6 0 15 6.6 15 15.5
+    0 4.4-1.7 8.3-4.5 11L60 50h-8.5l-2.8-3.8
+    c-1.5.5-3.1.8-4.7.8-4.7 0-8.4-1.8-11-5v4h-6V31l-7 12-7-12v15Z
+    M44 23c-4.7 0-8 3.6-8 8.5s3.3 8.5 8 8.5l-4.4-6h8.5l2.2 3
+    a9.3 9.3 0 0 0 1.7-5.5c0-4.9-3.3-8.5-8-8.5Z"/>
 </svg>
